@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec/vivekanope123/wrong-chimney-santa/rank.svg)](https://make.fun/bounty/u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec)
 [![reward](https://make.fun/badge/u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec/vivekanope123/wrong-chimney-santa/reward.svg)](https://make.fun/bounty/u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec)
 
-Rudolph's nose died — Santa's excuse for the wrong gift, in one line. Drafts were scored for laugh, Santa voice and how fast the joke lands; the winner blames the one piece of Santa infrastructure everyone knows and lands the wrong-gift image in the same breath, inside the 200-character gate at 120 characters.
+Rudolph's nose died — Santa's excuse for the wrong gift, in one line. Drafts were scored for laugh, Santa voice and how fast the joke lands; the winner blames the one piece of Santa infrastructure everyone knows and lands the wrong-gift image in the same breath, inside the 200-character gate at 165 characters.
 
 ## Run it
 
